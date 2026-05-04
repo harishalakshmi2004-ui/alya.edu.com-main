@@ -32,7 +32,8 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
-
+.env
+*.ps1
 # vercel
 .vercel
 
@@ -44,3 +45,6 @@ next-env.d.ts
 .worktrees/
 
 .vercel
+.env
+node_modules
+*.ps1
